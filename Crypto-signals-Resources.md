@@ -5,11 +5,11 @@
 # Context:
 
 * [Signals Portfolio Management](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#signals-portfolio-management)
-* Crypto Wallets
-* Crypto Traders @ Twitter
-* Crypto Media Outlets
-* Crypto Exchanges
-* About Whaleagents
+* [Crypto Wallets](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#crypto-wallets)
+* [Crypto Traders @ Twitter](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#crypto-traders-of-twitter)
+* [Crypto Media Outlets](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#crypto-media-outlets)
+* [Crypto Exchanges](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#crypto-exchanges)
+* [About Whaleagents](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#about-whaleagents)
 
 
 ## Signals Portfolio Management
