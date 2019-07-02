@@ -7,6 +7,7 @@
 * Signals Portfolio Management
 * Crypto Wallets
 * Crypto Traders @ Twitter
+* Crypto Media Outlets
 * Crypto Exchanges
 
 
@@ -46,4 +47,13 @@ You should be aware of the well-known cryptocurrency news websites out there in 
 * <a href="https://cryptopotato.com" rel="dofollow">CryptoPotato</a>
 * <a href="https://coindesk.com" rel="nofollow">CoinDesk</a>
 * <a href="https://Bitcoin.org" rel="nofollow">Bitcoin Core Official</a>
+
+## Crypto Exchanges
+
+The most Secured & trustworthy cryptocurrency Exchanges for 2019
+
+* <a href="https://binance.com/en" rel="dofollow">Binance</a>
+* <a href="https://bittrex.com" rel="dofollow">Bittrex</a>
+* <a href="https://coinbase.com" rel="nofollow">Coinbase</a>
+* <a href="https://kraken.com" rel="nofollow">Kraken</a>
 
