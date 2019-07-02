@@ -21,6 +21,8 @@ Recommended Portfolio resources To manage your crypto trading signals portfolio 
 
 ## Crypto Wallets
 
+Recommended & And well known Trusted wallets. **Remember** to ALWAYS enable 2FA when using a Web-Based Wallet.
+
 * <a href="https://electrum.org/#home" rel="nofollow">Electrum - Secure wallet MIT with 200+ contributors</a>
 * <a href="https://www.blockchain.com/wallet#/" rel="nofollow">BlockchainCom - Web Based wallet</a>
 * <a href="https://www.exodus.io/" rel="nofollow">Exodus : Multi-Cryptocurrencies Storage Desktop Wallet </a>
