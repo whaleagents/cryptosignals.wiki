@@ -3,7 +3,7 @@ Welcome to the [Whaleagent](whaleagent.club) crypto signals wiki. Our goal is to
 * Signals Portfolio Management
 * Crypto Wallets
 * Crypto Traders @ Twitter
-* Crypto Exchanges
+* 
 
 
 
