@@ -1,0 +1,1 @@
+Welcome to the Whaleagent crypto signals wiki. Our goal is to provide you with High-quality resources to follow the cryptocurrency market in order to do Proper research before you decided to follow any signal from Telegram signals channel provider.
