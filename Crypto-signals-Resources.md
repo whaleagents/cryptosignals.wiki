@@ -15,8 +15,11 @@
 Recommended Portfolio resources To manage your crypto trading signals portfolio gains.
 
 <a href="https://apps.apple.com/us/app/coindex/id1251487103" rel="nofollow">Coindex</a>
+
 <a href="https://cryptocentral.ai/" rel="dofollow">Crypto Central</a>
+
 <a href="https://delta.app/en" rel="dofollow">Delta</a>
+
 <a href="https://cryptagon.io/" rel="dofollow">Cryptogon</a>
 
 
