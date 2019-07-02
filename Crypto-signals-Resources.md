@@ -22,5 +22,14 @@ Recommended Portfolio resources To manage your crypto trading signals portfolio 
 
 * <a href="https://cryptagon.io/" rel="dofollow">Cryptogon</a>
 
+## Crypto Wallets
+
+* <a href="https://electrum.org/#home" rel="nofollow">Electrum - Secure wallet MIT with 200+ contributors</a>
+* <a href="https://www.blockchain.com/wallet#/" rel="nofollow">BlockchainCom - Web Based wallet</a>
+* <a href="https://www.exodus.io/" rel="nofollow">Exodus : Multi-Cryptocurrencies Storage Desktop Wallet </a>
+* <a href="https://samouraiwallet.com/" rel="nofollow">Samourai Wallet : Privacy Based Wallet for Mobile</a>
+
+
+
 
 
