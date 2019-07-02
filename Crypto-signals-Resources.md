@@ -60,7 +60,7 @@ The most Secured & trustworthy cryptocurrency Exchanges for 2019
 
 ## About Whaleagents
 
-Stay connected with the WhaleAgents Trading team and feel free to join our Public telegram channel where share our Personal Trades / Signals
+Stay connected with the WhaleAgents Trading team and feel free to join our Public telegram channel where we share our Personal Trades / Signals
 
 * <a href="https://tradingview.com/WhaleAgents/" rel="dofollow">Tradingview</a>
 * <a href="https://www.reddit.com/r/WhaleAgents/" rel="dofollow">Reddit</a>
