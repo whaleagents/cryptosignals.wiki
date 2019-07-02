@@ -29,6 +29,12 @@ Recommended & And well known Trusted wallets. **Remember** to ALWAYS enable 2FA 
 * <a href="https://samouraiwallet.com/" rel="nofollow">Samourai Wallet : Privacy Based Wallet for Mobile</a>
 
 
+## Crypto Traders of Twitter
 
+When you are a dedicated cryptocurrency Signals followers it's always Recommended to follow well-known Traders in Twitter to stay updated about the Market.
 
+* <a href="Https://twitter.com/whaleagents" rel="dofollow">@Whaleagents</a>
+* <a href="https://twitter.com/whalepanda" rel="nofollow">@Whalepanda</a>
+* <a href="https://twitter.com/VinnyLingham" rel="nofollow">@VinnyLingham</a>
+* <a href="https://twitter.com/VentureCoinist" rel="nofollow">@VentureCoinist</a>
 
