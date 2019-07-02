@@ -9,6 +9,7 @@
 * Crypto Traders @ Twitter
 * Crypto Media Outlets
 * Crypto Exchanges
+* About Whaleagents
 
 
 ## Signals Portfolio Management
@@ -56,4 +57,20 @@ The most Secured & trustworthy cryptocurrency Exchanges for 2019
 * <a href="https://bittrex.com" rel="dofollow">Bittrex</a>
 * <a href="https://coinbase.com" rel="nofollow">Coinbase</a>
 * <a href="https://kraken.com" rel="nofollow">Kraken</a>
+
+## About Whaleagents
+
+Stay connected with the WhaleAgents Trading team and feel free to join our Public telegram channel where share our Personal Trades / Signals
+
+* <a href="https://tradingview.com/WhaleAgents/" rel="dofollow">Tradingview</a>
+* <a href="https://www.reddit.com/r/WhaleAgents/" rel="dofollow">Reddit</a>
+* <a href="https://t.me/whaleagent" rel="nofollow">Telegram</a>
+* <a href="https://steemit.com/@whaleagent" rel="dofollow">Steemit</a>
+* <a href="https://whaleagent.club/about-us/" rel="nofollow">About us</a>
+
+
+
+
+
+
 
