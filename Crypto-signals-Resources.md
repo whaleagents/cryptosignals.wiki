@@ -7,7 +7,7 @@ Welcome to the [Whaleagent](whaleagent.club) crypto signals wiki. Our goal is to
 
 
 
-
+<li><a href="https://www.binance.com" rel="nofollow">Binance</a>
 
 
 
