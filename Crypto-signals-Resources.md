@@ -12,6 +12,10 @@
 * [Crypto Media Outlets](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#crypto-media-outlets)
 * [Crypto Exchanges](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#crypto-exchanges)
 * [About Whaleagents](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#about-whaleagents)
+* [Buy & Sell Signal Advice](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#best-buysell-crypto-signal-advice)
+* [Needed Elements for A Signal](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#the-necessary-elements-in-a-good-cryptocurrency-signal)
+* [Choose a Crypto signal Provider](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#how-to-choose-a-good-crypto-signal-provider)
+* [Take your time to choose a Crypto Signal Provider](https://github.com/whaleagents/cryptosignals/wiki/Crypto-signals-Resources#take-your-time-to-choose-a-crypto-signal-provider)
 
 
 ## Signals Portfolio Management
